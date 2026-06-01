@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 아이돌 데뷔 프로젝트</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DungGeunMo&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>나의 아이돌 데뷔 프로젝트</h1>
+    </header>
+
+    <main>
+        <div id="game-container">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            
+            <div id="ui-layer" class="hidden">
+                <div class="stat-box">💰 돈: <span id="stat-money">0</span></div>
+                <div class="stat-box">🎵 음악: <span id="stat-vocal">0</span></div>
+                <div class="stat-box">💃 춤: <span id="stat-dance">0</span></div>
+                <div class="stat-box">🌟 오디션: <span id="stat-score">0</span></div>
+            </div>
+        </div>
+
+        <section id="how-to-play">
+            <h2>🎮 게임 방법</h2>
+            <ul>
+                <li><strong>진행:</strong> 스페이스바 또는 화면을 <strong>클릭</strong>하여 스토리를 진행하세요.</li>
+                <li><strong>이동/액션:</strong> <strong>키보드 방향키(상하좌우)</strong>를 사용하여 미니게임을 클리어하세요.</li>
+                <li><strong>타이핑 미니게임:</strong> 제시되는 방향키 패턴을 빠르고 정확하게 입력하여 실력을 뽐내세요!</li>
+            </ul>
+        </section>
+
+        <section id="artist-statement">
+            <h2>🎨 아티스트 스테이트먼트</h2>
+            <p>
+                본 작품은 아이돌을 꿈꾸는 평범한 소녀의 성장 서사를 다루는 웹 기반 인터랙티브 스토리 게임입니다. 
+                플레이어는 아르바이트, 보컬 연습, 댄스 연습 등의 미니게임을 방향키 조작으로 수행하며, 주인공이 겪는 노력의 과정과 성취감을 직접 경험하게 됩니다. 
+                옛날 플래시 게임의 감성과 파스텔 톤의 아기자기한 비주얼을 통해 향수를 자극하면서도 직관적이고 몰입감 있는 플레이 경험을 제공하고자 하였습니다.
+            </p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
